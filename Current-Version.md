@@ -1,6 +1,6 @@
 ## Obtaining the Current Version of RedDog:
 
-The latest version of the pipeline is available from https://github.com/katholt/RedDog
+The latest version of the pipeline (v0.4.9) is available from https://github.com/katholt/RedDog
 
 Make sure that you obtain the ‘Master’ version, which is always the latest, tested version of the pipeline, and not one of the development branches. 
 
