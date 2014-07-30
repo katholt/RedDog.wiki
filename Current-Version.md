@@ -35,6 +35,6 @@ SamTools v0.1.19       ([http://samtools.sourceforge.net/](http://samtools.sourc
 ea-utils v1.1.2        ([https://code.google.com/p/ea-utils/](https://code.google.com/p/ea-utils/))<br>
 FastTree v2.1.7        ([http://www.microbesonline.org/fasttree/](http://www.microbesonline.org/fasttree/))<br>
 <br>
-The list above does not include any further dependencies required by any of the above packages to run correctly – make sure you carefully follow the instructions for each when installing.<br>
+The list above does not include any further dependencies required by any of the above packages to run correctly – make sure you carefully follow the instructions for each when installing.<br><br>
 [Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br>
 
