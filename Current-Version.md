@@ -13,7 +13,7 @@ git clone https://github.com/katholt/RedDog RedDog_v049
 
 You will be asked for your Github account name and password. This command will then create a new folder named 'RedDog_v049' with the latest version of the pipeline.
 
-[Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br><br>
+[Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br>
 
 ## Reporting a Problem with RedDog:
 
@@ -21,7 +21,7 @@ If you want to report a problem with RedDog, or to suggest a change or improveme
 
 When reporting a bug, be sure to include any relevant error messages, the version of the pipeline being used, and the location of the pipeline and the log files (if not within the pipeline folder).
 
-[Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br><br>
+[Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br>
 
 ## RedDog Dependencies:<br>
 
@@ -35,6 +35,6 @@ SamTools v0.1.19       ([http://samtools.sourceforge.net/](http://samtools.sourc
 ea-utils v1.1.2        ([https://code.google.com/p/ea-utils/](https://code.google.com/p/ea-utils/))<br>
 FastTree v2.1.7        ([http://www.microbesonline.org/fasttree/](http://www.microbesonline.org/fasttree/))<br>
 <br>
-The list above does not include any further dependencies required by any of the above packages to run correctly – make sure you carefully follow the instructions for each when installing.<br><br>
-[Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br><br>
+The list above does not include any further dependencies required by any of the above packages to run correctly – make sure you carefully follow the instructions for each when installing.<br>
+[Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br>
 
