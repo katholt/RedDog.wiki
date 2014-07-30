@@ -11,6 +11,6 @@ To be done
 [Obtaining the Current Version of RedDog](https://github.com/katholt/RedDog/wiki/Current-Version#obtaining-the-current-version-of-reddog)<br>
 [Reporting a Problem with RedDog](https://github.com/katholt/RedDog/wiki/Current-Version#reporting-a-problem-with-reddog)<br>
 [RedDog Dependencies](https://github.com/katholt/RedDog/wiki/Current-Version#reddog-dependencies)<br>
-
+[Running the Pipeline](https://github.com/katholt/RedDog/wiki/Running-the-Pipeline#running-the-pipeline)
 
 
