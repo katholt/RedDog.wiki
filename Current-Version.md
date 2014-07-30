@@ -5,9 +5,11 @@ The latest version of the pipeline is available from https://github.com/katholt/
 Make sure that you obtain the ‘Master’ version, which is always the latest, tested version of the pipeline, and not one of the development branches. 
 
 To download the latest version from github onto barcoo:
+
 Change directory (cd) to your directory on the shared drive where you will keep the new version of the pipeline (e.g. cd /vlsci/VR0082/shared/davide)
 
 Then:
+
 module load git
 git clone https://github.com/katholt/RedDog RedDog_v049
 
