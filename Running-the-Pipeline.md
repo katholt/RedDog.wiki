@@ -26,7 +26,7 @@ screen
  
 This opens a new screen connection in the same terminal session, and you will get the 'welcome' message. You will be in the same directory as when you entered 'screen'. If you do want to run the pipeline in the screen session, you will have to do the two following steps when you start a new screen session:
 
-module purge
+module purge<br>
 module load vlsci
 
 Then change to the RedDog directory (using 'cd'), load the python module as usual, and then launch the pipeline. 
@@ -35,7 +35,8 @@ You can detach from the screen by entering crtl-a d (hit 'a' while holding the '
 
 To re-attach to the session, just type in screen -r to recover the session.  You can do this from any computer, but do remember to detach if you are just checking from home, for example. Screen sessions will keep running even if your connection to VLSCI is broken for some reason. For more details on screen, including running more than one screen session and naming sessions, look at the following: [screen quick_reference](http://aperiodic.net/screen/quick_reference)
 
-There is one important caveat to using screen; it does not hold a record of the lines as it goes so you can't scroll back to examine an error for example.
+There is one important caveat to using screen; it does not hold a record of the lines as it goes so you can't scroll back to examine an error for example.<br>
 
+[Home](https://github.com/katholt/RedDog/wiki#reddog-v049---instruction-manual)<br>
 
 
