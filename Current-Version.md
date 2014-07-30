@@ -15,7 +15,7 @@ You will be asked for your Github account name and password. This command will t
 
 ## Reporting a Problem with RedDog:
 
-If you want to report a problem with RedDog, or to suggest a change or improvement, please use the RedDog issues page on Github.
+If you want to report a problem with RedDog, or to suggest a change or improvement, please use the [RedDog issues page](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fkatholt%2FRedDog%2Fissues&sa=D&sntz=1&usg=AFrqEzcbR9AnPwK0Y6y7rbWPSRHKCo_Z0A) on Github.
 
 When reporting a bug, be sure to include any relevant error messages, the version of the pipeline being used, and the location of the pipeline and the log files (if not within the pipeline folder).
 
