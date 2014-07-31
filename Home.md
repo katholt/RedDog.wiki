@@ -1,1 +1,3 @@
-Welcome to the [RedDog](https://github.com/katholt/RedDog/wiki/1.-Instruction-Manual#reddog-v049---instruction-manual) wiki!
+Welcome to the RedDog wiki!
+
+[RedDog Instruction Manual](https://github.com/katholt/RedDog/wiki/1.-Instruction-Manual#reddog-v049---instruction-manual)
