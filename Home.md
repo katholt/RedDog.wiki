@@ -3,5 +3,5 @@ Welcome to the RedDog wiki!
 [RedDog Instruction Manual](https://github.com/katholt/RedDog/wiki/1.-Instruction-Manual#reddog-v049---instruction-manual)
 
 To be done:<br>
-[RedDog tutorial](https://www.dropbox.com/sh/xda6xltk3yvxisq/AABwPy9ZazTMFv7UhOF7fDjqa?dl=0) using O104:H4 outbreak
-(linked folder also contains the manual, a small test data set and the FASTA data for the tutorial)
+[RedDog tutorial](https://www.dropbox.com/sh/xda6xltk3yvxisq/AABwPy9ZazTMFv7UhOF7fDjqa?dl=0) using the 2011 E. coli O104:H4 outbreak  
+(linked folder also contains the manual,<br>a small test data set and the FASTA data for the tutorial)
